@@ -7,6 +7,10 @@
 
 ![Photo of Eyelash Peripherals Corne](https://ae01.alicdn.com/kf/Sa797fee25edd44248fbfdb0e13d44e00B.jpg)
 
+- 2026/12/8
+  1. The peripheral (right) OLED now shows a static image instead of an animation to reduce power consumption.
+  2. Supports the latest DYA Studio version.
+
 -2026/6/22
 The keyboard now supports key remapping via DYA STUDIO. Chinese users should contact the seller to obtain the Chinese version of the DYA STUDIO installer. This PC software offers better key remapping functionality than ZMK Studio. Website: https://studio.dya.cormoran.works/ https://studio.dya.cormoran.works/
 
